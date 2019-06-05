@@ -21,6 +21,7 @@ Name
 []Destination -- save to file>? Email? etc
 
 #Input
+
 A set of prompts to the user to collect data, and information about 
 Fields[]
 User
@@ -28,6 +29,7 @@ When was it created
 Comments -- brief description about this instance of the action
 
 #Fields
+
 Kind -- text , datetunem currency, picklist, string, numeric
 Prompt - Text shown to the user 
 Id - Unique Identifier
@@ -36,17 +38,20 @@ Remember -- Do I save answers between imput / actions
 Filter -- criteria 
 
 # Filter
+
 Name -- nane of the critera ot check
 Value -- the value that must mathc
 
 
 #Criteria
+
 Name -- short computer friendly tag
 Prompt -- What we are asking them
 Answers -- name/value pairs of strings that give valid options
 
 
 #Assignment
+
 A mapping of an input value to a form field
 Inoput Field -- the field that name
 Form FIeld -- the document's field  and the document
@@ -54,6 +59,7 @@ Filter -- If true, the assignment happens
 
 
 # Form 
+
 A document of some kind that we are filling out using assignments bawed on input
 Name -- friendly name of the form
 Path -- file path where the form exists
