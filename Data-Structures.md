@@ -20,7 +20,7 @@ Name
 []Criteria -- filters that we will show the user and store values
 []Destination -- save to file>? Email? etc
 
-#Input
+# Input
 
 A set of prompts to the user to collect data, and information about 
 Fields[]
@@ -28,7 +28,7 @@ User
 When was it created
 Comments -- brief description about this instance of the action
 
-#Fields
+# Fields
 
 Kind -- text , datetunem currency, picklist, string, numeric
 Prompt - Text shown to the user 
@@ -43,14 +43,14 @@ Name -- nane of the critera ot check
 Value -- the value that must mathc
 
 
-#Criteria
+# Criteria
 
 Name -- short computer friendly tag
 Prompt -- What we are asking them
 Answers -- name/value pairs of strings that give valid options
 
 
-#Assignment
+# Assignment
 
 A mapping of an input value to a form field
 Inoput Field -- the field that name
