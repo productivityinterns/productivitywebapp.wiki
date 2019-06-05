@@ -5,8 +5,16 @@
 * Sign Forms (Maybe?)
 
 
-# Action 
-A unique process for:
+# Flow
+```
+A unique process for collecting information for a specific business use
+An action collects a set of inputs, criteria, and exports forms modified by assignments 
+Collect Criteria
+Take Input
+Assign values to forms
+Save forms
+Maybe send them to destinations
+```
 Check a for criteria -- 
 take input
 assign inpout to forms based on criteria
